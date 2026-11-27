@@ -1,0 +1,35 @@
+To: (missing)
+Subject: Napravio sam novi sajt za Veterinarska ambulanta Blok Vet, besplatan pregled
+
+Poštovani,
+
+Moje ime je Vaše Ime i izrađujem sajtove za lokalne firme u Beogradu.
+Primetio sam da Veterinarska ambulanta Blok Vet još uvek nema svoj sajt, pa sam napravio probnu verziju
+sajta, potpuno besplatno i bez ikakve obaveze:
+
+  https://radanovicslobo10-code.github.io/http-localhost-3000-me-menu/sites/veterinarska-ambulanta-blok-vet/
+
+Sajt radi na svim telefonima i ima:
+  • dugme za direktan poziv i formu za brzo zakazivanje,
+  • radno vreme sa oznakom „otvoreno/zatvoreno" uživo,
+  • mapu sa uputstvom kako do vas,
+  • podešavanja za Google pretragu, da bi vas nove mušterije lakše pronašle.
+
+Ako vam se dopada, mogu da ga postavim na vaš domen (npr. blokvet.rs)
+i da ga dopunim vašim fotografijama, cenama i tekstom:
+
+  • Izrada i postavljanje: XX.000 RSD
+  • Hosting, domen i održavanje: X.XXX RSD mesečno
+
+Ova ponuda važi do nedelje, 29. novembra. Ako mi odgovorite do tada, sajt može
+da bude postavljen već sledeće nedelje.
+
+Slobodno mi odgovorite na ovaj mejl ili me pozovite na 06x/xxx-xxxx.
+
+Srdačan pozdrav,
+Vaše Ime
+06x/xxx-xxxx
+
+--
+Ako ne želite da vas ponovo kontaktiram, samo odgovorite sa "odjava"
+i neću vam više pisati.

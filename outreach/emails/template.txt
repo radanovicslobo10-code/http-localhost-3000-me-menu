@@ -8,15 +8,20 @@ sajta, potpuno besplatno i bez ikakve obaveze:
 
   {demo_url}
 
-Sajt je prilagođen mobilnim telefonima. Ima dugme za direktan poziv, mapu
-i radno vreme, a podešen je i za Google pretragu, da bi vas mušterije
-lakše pronašle.
+Sajt radi na svim telefonima i ima:
+  • dugme za direktan poziv i formu za brzo zakazivanje,
+  • radno vreme sa oznakom „otvoreno/zatvoreno" uživo,
+  • mapu sa uputstvom kako do vas,
+  • podešavanja za Google pretragu, da bi vas nove mušterije lakše pronašle.
 
-Ako vam se dopada, mogu da ga postavim na vaš domen (npr. {domain_hint})
+Ako vam se dopada, mogu da ga postavim na vaš domen (npr. {domain})
 i da ga dopunim vašim fotografijama, cenama i tekstom:
 
   • Izrada i postavljanje: {price_setup}
   • Hosting, domen i održavanje: {price_monthly} mesečno
+
+Ova ponuda važi do {deadline}. Ako mi odgovorite do tada, sajt može
+da bude postavljen već sledeće nedelje.
 
 Slobodno mi odgovorite na ovaj mejl ili me pozovite na {sender_phone}.
 

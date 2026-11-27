@@ -27,7 +27,7 @@ def render(row, cfg):
     site_line = ("već ima sajt, ali bi mogao da bude moderniji i bolji na mobilnom"
                  if row["slug"] in HAS_SITE else "još uvek nema svoj sajt")
     text = tpl.format(business=row["business"], demo_url=row["demo_url"], site_line=site_line,
-                      domain_hint=row["slug"].split("-", 1)[-1] + ".rs", **cfg)
+                      domain=row["domain"], **cfg)
     subject, body = text.split("\n", 1)
     return subject.removeprefix("Subject: ").strip(), body.lstrip("\n")
 
@@ -45,6 +45,8 @@ def main():
     if not send:
         print("Dry run: nothing sent. Review the drafts, then run with --send.")
         return
+    if "--send" in sys.argv and "--ignore-deadline" not in sys.argv and datetime.date.today() > datetime.date(2026, 11, 28):
+        print("WARNING: the email says the offer is valid until", cfg["deadline"], "- update 'deadline' in config.json if that has passed or is too close.")
     if "Vaše Ime" in cfg["sender_name"] or "XX" in cfg["price_setup"]:
         sys.exit("Fill in config.json (name, phone and prices) before sending.")
     pw = os.environ.get("SMTP_PASSWORD") or sys.exit("Set the SMTP_PASSWORD environment variable.")
