@@ -7,7 +7,7 @@ Moje ime je Vaše Ime i izrađujem sajtove za lokalne firme u Beogradu.
 Primetio sam da Stomatološka ordinacija Dr Radlovački već ima sajt, ali bi mogao da bude moderniji i bolji na mobilnom, pa sam napravio probnu verziju
 sajta, potpuno besplatno i bez ikakve obaveze:
 
-  https://radanovicslobo10-code.github.io/http-localhost-3000-me-menu/sites/stomatoloska-ordinacija-dr-radlovacki/
+  https://demo-sajtovi.onrender.com/sites/stomatoloska-ordinacija-dr-radlovacki/
 
 Sajt radi na svim telefonima i ima:
   • dugme za direktan poziv i formu za brzo zakazivanje,

@@ -7,7 +7,7 @@ Moje ime je Vaše Ime i izrađujem sajtove za lokalne firme u Beogradu.
 Primetio sam da Caffe restoran Ole još uvek nema svoj sajt, pa sam napravio probnu verziju
 sajta, potpuno besplatno i bez ikakve obaveze:
 
-  https://radanovicslobo10-code.github.io/http-localhost-3000-me-menu/sites/caffe-restoran-ole/
+  https://demo-sajtovi.onrender.com/sites/caffe-restoran-ole/
 
 Sajt radi na svim telefonima i ima:
   • dugme za direktan poziv i formu za brzo zakazivanje,
