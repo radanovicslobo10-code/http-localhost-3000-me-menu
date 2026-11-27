@@ -1,0 +1,30 @@
+To: (missing)
+Subject: Napravio sam novi sajt za Caffe restoran Ole, besplatan pregled
+
+Poštovani,
+
+Moje ime je Vaše Ime i izrađujem sajtove za lokalne firme u Beogradu.
+Primetio sam da Caffe restoran Ole još uvek nema svoj sajt, pa sam napravio probnu verziju
+sajta, potpuno besplatno i bez ikakve obaveze:
+
+  https://radanovicslobo10-code.github.io/http-localhost-3000-me-menu/sites/caffe-restoran-ole/
+
+Sajt je prilagođen mobilnim telefonima. Ima dugme za direktan poziv, mapu
+i radno vreme, a podešen je i za Google pretragu, da bi vas mušterije
+lakše pronašle.
+
+Ako vam se dopada, mogu da ga postavim na vaš domen (npr. restoran-ole.rs)
+i da ga dopunim vašim fotografijama, cenama i tekstom:
+
+  • Izrada i postavljanje: XX.000 RSD
+  • Hosting, domen i održavanje: X.XXX RSD mesečno
+
+Slobodno mi odgovorite na ovaj mejl ili me pozovite na 06x/xxx-xxxx.
+
+Srdačan pozdrav,
+Vaše Ime
+06x/xxx-xxxx
+
+--
+Ako ne želite da vas ponovo kontaktiram, samo odgovorite sa "odjava"
+i neću vam više pisati.

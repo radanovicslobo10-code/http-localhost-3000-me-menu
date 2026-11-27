@@ -1,0 +1,29 @@
+Subject: Napravio sam novi sajt za {business}, besplatan pregled
+
+Poštovani,
+
+Moje ime je {sender_name} i izrađujem sajtove za lokalne firme u Beogradu.
+Primetio sam da {business} {site_line}, pa sam napravio probnu verziju
+sajta, potpuno besplatno i bez ikakve obaveze:
+
+  {demo_url}
+
+Sajt je prilagođen mobilnim telefonima. Ima dugme za direktan poziv, mapu
+i radno vreme, a podešen je i za Google pretragu, da bi vas mušterije
+lakše pronašle.
+
+Ako vam se dopada, mogu da ga postavim na vaš domen (npr. {domain_hint})
+i da ga dopunim vašim fotografijama, cenama i tekstom:
+
+  • Izrada i postavljanje: {price_setup}
+  • Hosting, domen i održavanje: {price_monthly} mesečno
+
+Slobodno mi odgovorite na ovaj mejl ili me pozovite na {sender_phone}.
+
+Srdačan pozdrav,
+{sender_name}
+{sender_phone}
+
+--
+Ako ne želite da vas ponovo kontaktiram, samo odgovorite sa "odjava"
+i neću vam više pisati.

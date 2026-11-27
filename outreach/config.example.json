@@ -1,0 +1,9 @@
+{
+  "sender_name": "Vaše Ime",
+  "sender_phone": "06x/xxx-xxxx",
+  "sender_email": "you@gmail.com",
+  "price_setup": "XX.000 RSD",
+  "price_monthly": "X.XXX RSD",
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587
+}
