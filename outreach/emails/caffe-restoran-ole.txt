@@ -1,35 +1,35 @@
 To: (missing)
-Subject: Napravio sam novi sajt za Caffe restoran Ole, besplatan pregled
+Subject: Caffe restoran Ole: napravio sam vam sajt, pogledajte ga pre nedelje
 
 Poštovani,
 
-Moje ime je Vaše Ime i izrađujem sajtove za lokalne firme u Beogradu.
-Primetio sam da Caffe restoran Ole još uvek nema svoj sajt, pa sam napravio probnu verziju
-sajta, potpuno besplatno i bez ikakve obaveze:
+Kad neko iz Borče poželi dobru kafu ili ručak, prvo uzme telefon i pretraži. Koliko sam mogao da pronađem, Caffe restoran Ole se na internetu pojavljuje samo u adresaru, bez ponude i bez načina da vas gost brzo rezerviše.
 
-  https://demo-sajtovi.onrender.com/sites/caffe-restoran-ole/
+Zato sam, bez najave i potpuno besplatno, napravio kompletan sajt za „Caffe restoran Ole". Otvorite ga odmah, sa telefona ili računara:
 
-Sajt radi na svim telefonima i ima:
-  • dugme za direktan poziv i formu za brzo zakazivanje,
+  https://sajtovi-demo-beograd.onrender.com/caffe-restoran-ole/
+
+Šta ćete na njemu videti:
+  • vaše usluge, adresu i mapu, sve na jednom mestu,
+  • dugme za poziv jednim dodirom i formu za brzo zakazivanje,
   • radno vreme sa oznakom „otvoreno/zatvoreno" uživo,
-  • mapu sa uputstvom kako do vas,
-  • podešavanja za Google pretragu, da bi vas nove mušterije lakše pronašle.
+  • izgled koji se prilagođava telefonu, jer većina ljudi danas traži lokalne usluge upravo sa telefona,
+  • podešavanja za Google pretragu, da vas lakše pronađu novi klijenti.
 
-Ako vam se dopada, mogu da ga postavim na vaš domen (npr. caffeole.rs)
-i da ga dopunim vašim fotografijama, cenama i tekstom:
+Ovo je probna verzija. Tekst, boje, fotografije i cene prilagođavamo vama, i ništa ne ide uživo dok vi to ne odobrite.
 
-  • Izrada i postavljanje: XX.000 RSD
+Ako vam se dopadne, evo kako izgleda saradnja:
+  • Izrada i postavljanje na vaš domen (npr. caffeole.rs): XX.000 RSD, jednokratno
   • Hosting, domen i održavanje: X.XXX RSD mesečno
+  • Sajt je spreman za objavu u roku od nekoliko dana od vašeg odgovora
+  • Bez ugovorne obaveze: ako vam sajt ne odgovara, ne plaćate ništa
 
-Ova ponuda važi do nedelje, 29. novembra. Ako mi odgovorite do tada, sajt može
-da bude postavljen već sledeće nedelje.
+Demo držim rezervisanim samo za vas do nedelje, 29. novembra. Zato vas molim da mi odgovorite do tada, makar jednom rečenicom.
 
-Slobodno mi odgovorite na ovaj mejl ili me pozovite na 06x/xxx-xxxx.
+Najlakše je da odgovorite sa „Da, zanima me" i javiću vam se istog dana, ili me pozovite direktno na 06x/xxx-xxxx.
 
 Srdačan pozdrav,
 Vaše Ime
 06x/xxx-xxxx
 
---
-Ako ne želite da vas ponovo kontaktiram, samo odgovorite sa "odjava"
-i neću vam više pisati.
+P.S. Ako sajt nije za vas, slobodno ga samo pregledajte, bez ikakve obaveze. Ako ne želite da vas ponovo kontaktiram, odgovorite sa „odjava" i neću vam više pisati.

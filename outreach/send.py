@@ -18,6 +18,19 @@ HERE = pathlib.Path(__file__).resolve().parent
 LEADS = HERE / "leads.csv"
 HAS_SITE = {"stomatoloska-ordinacija-dr-radlovacki"}
 
+HOOKS = {
+ "caffe-restoran-ole": "Kad neko iz Borče poželi dobru kafu ili ručak, prvo uzme telefon i pretraži. Koliko sam mogao da pronađem, Caffe restoran Ole se na internetu pojavljuje samo u adresaru, bez ponude i bez načina da vas gost brzo rezerviše.",
+ "caffe-republic": "Kad neko sa Voždovca traži mesto za kafu ili večernji izlazak, odluku često donese prvih nekoliko sekundi na telefonu. Koliko sam mogao da pronađem, Caffe Republic nema svoju stranicu na kojoj bi gost video atmosferu, ponudu i kako do vas.",
+ "frizerski-salon-trifunel": "Klijenti danas biraju frizera tako što prvo pogledaju kako izgleda salon na internetu. Koliko sam mogao da pronađem, salon Trifunel u Ulici kralja Petra nema svoj sajt, pa se nove mušterije oslanjaju samo na broj telefona iz adresara.",
+ "vodoinstalater-dr-profi": "Kad pukne cev ili curi bojler, ljudi pretražuju telefonom i zovu prvog koga nađu, a taj poziv ide onom ko izgleda pouzdano i ko se lako pronađe. Koliko sam mogao da pronađem, Dr Profi nema svoj sajt, pa se na tom prvom pozivu oslanja samo na adresar.",
+ "stomatoloska-ordinacija-dr-radlovacki": "Vaša ordinacija ima ono što pacijenti aktivno traže: digitalni skener, 3D štampu, providne folije, kompjuterski vođenu implantologiju i besplatne konsultacije. Taj kvalitet treba da se vidi odmah, na telefonu, u prvih nekoliko sekundi.",
+ "auto-servis-babic": "Kad se upali lampica ili auto počne da zvecka, vlasnik prvo pretraži auto servis u svom kraju. Koliko sam mogao da pronađem, Auto servis Babić u Trepčanskoj ulici nema svoj sajt, pa vas novi klijenti iz Rakovice teško nalaze.",
+ "fizioterapeutska-ambulanta-vasic": "Ko ima bol u leđima ili vratu, retko zove nasumice: prvo pročita ko je lekar, šta radi i kako izgleda ordinacija. Koliko sam mogao da pronađem, ambulanta Vasić na Novom Beogradu nema svoj sajt, pa pacijent o vama zna samo ono što piše u adresaru.",
+ "hani-therapy": "Pacijentima je važno da pre prvog termina vide kome se poveravaju. Koliko sam mogao da pronađem, Hani Therapy na Čukarici nema svoj sajt, a to je mesto gde novi pacijent stvara prvi utisak o vašoj ordinaciji.",
+ "veterinarska-ambulanta-blok-vet": "Vlasnik ljubimca koji se razboli ne čeka: traži ambulantu koja radi baš sada. Vi radite svaki dan, čak i nedeljom uveče, a koliko sam mogao da pronađem, Blok Vet nema sajt na kome bi to pisalo, pa vas ti ljudi možda nikad ne nađu.",
+ "beauty-centar-ricco": "Klijentkinje biraju salon po utisku, a utisak se stvara na telefonu, pre prvog poziva. Koliko sam mogao da pronađem, Beauty centar Ricco na Đermu nema svoj sajt, a radite do 21 h radnim danima, što je ogromna prednost koju niko ne vidi.",
+}
+
 def load_config():
     p = HERE / "config.json"
     return json.loads((p if p.exists() else HERE / "config.example.json").read_text(encoding="utf-8"))
@@ -27,7 +40,7 @@ def render(row, cfg):
     site_line = ("već ima sajt, ali bi mogao da bude moderniji i bolji na mobilnom"
                  if row["slug"] in HAS_SITE else "još uvek nema svoj sajt")
     text = tpl.format(business=row["business"], demo_url=row["demo_url"], site_line=site_line,
-                      domain=row["domain"], **cfg)
+                      domain=row["domain"], hook=HOOKS[row["slug"]], **cfg)
     subject, body = text.split("\n", 1)
     return subject.removeprefix("Subject: ").strip(), body.lstrip("\n")
 
