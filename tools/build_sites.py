@@ -202,7 +202,7 @@ def render(b):
     fh, fb = t["head"], t.get("body", "Inter")
     fam = lambda f: urllib.parse.quote_plus(f) + ":wght@400;500;600;700"
     fonts = f"family={fam(fh)}" + (f"&family={fam(fb)}" if fb != fh else "")
-    if fh in ("Bebas Neue", "Archivo Black", "Italiana", "DM Serif Display"):
+    if fh in ("Bebas Neue", "Archivo Black", "Italiana", "DM Serif Display", "Marcellus"):
         fonts = fonts.replace(urllib.parse.quote_plus(fh) + ":wght@400;500;600;700", urllib.parse.quote_plus(fh))
     q = urllib.parse.quote(b["name"] + ", " + b["address"])
     phones = b["phones"]; primary = phones[0] if phones else None
@@ -262,7 +262,7 @@ def render(b):
         ld["openingHours"] = [f"{en[i]} {r}" for i, rs in enumerate(b["hours"]) for r in rs]
 
     vars_ = (f"--bg:{t['bg']};--ink:{t['ink']};--accent:{t['accent']};--soft:{t['soft']};"
-             f"--card:{t['soft'] if dark else '#fff'};--on-accent:{'#111' if dark else '#fff'};"
+             f"--card:{t['soft'] if dark else '#fff'};--on-accent:{t.get('on_accent', '#111' if dark else '#fff')};"
              f"--line:color-mix(in srgb,{t['ink']} 10%,transparent);--line2:color-mix(in srgb,{t['ink']} 20%,transparent);"
              f"--fh:'{fh}',Georgia,serif;--fb:'{fb}',system-ui,sans-serif")
     call_bar = ""

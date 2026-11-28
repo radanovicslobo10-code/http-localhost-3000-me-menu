@@ -31,6 +31,16 @@ HOOKS = {
  "beauty-centar-ricco": "Klijentkinje biraju salon po utisku, a utisak se stvara na telefonu, pre prvog poziva. Koliko sam mogao da pronađem, Beauty centar Ricco na Đermu nema svoj sajt, a radite do 21 h radnim danima, što je ogromna prednost koju niko ne vidi.",
 }
 
+
+HOOKS.update({
+ "hair-studio-marko": "Većina klijenata bira frizera tako što prvo pogleda kako salon izgleda na internetu. Koliko sam mogao da pronađem, Hair Studio Marko nema svoj sajt, a vi radite od 7:30, što je velika prednost za one koji se sređuju pre posla, ali to niko ne može da vidi.",
+ "beauty-studio-spago": "Ponuda Beauty Studija Spago je veoma široka: od nege lica i masaža do noktiju, obrva i trepavica. Koliko sam mogao da pronađem, na internetu se ta ponuda nigde ne vidi na jednom mestu, pa novi klijenti ne znaju sve što im možete pružiti.",
+ "caffe-chicago": "Zastakljena bašta, sveže ceđeni sokovi i vino, uz rad svaki dan do ponoći: Caffe Chicago ima mnogo toga što gosti rado traže. Koliko sam mogao da pronađem, na internetu se to ne vidi nigde na jednom mestu, pa vas novi gosti sa Banovog brda teško pronalaze.",
+ "vodoinstalater-cile": "Kad pukne cev ili se zapuši kanalizacija, ljudi odmah pretražuju telefonom i zovu prvog koga nađu. Koliko sam mogao da pronađem, Vodoinstalater Cile nema svoj sajt, pa vas komšije iz Obrenovca koje traže pomoć možda ne nađu.",
+ "auto-gume-gumex": "Ko menja gume, uporedi nekoliko vulkanizera pre nego što pozove. Gumex ima snažnu ponudu: nove, polovne i protektirane gume poznatih marki, besplatnu montažu uz kupovinu i skladištenje, a koliko sam mogao da pronađem, nema svoj sajt na kome bi sve to pisalo.",
+ "ada-vet": "Kad ljubimac ima problem, vlasnik traži ambulantu koja radi i koja nudi baš to što mu treba. Ada Vet radi hitne intervencije, stomatologiju, hirurgiju i kućne posete, a koliko sam mogao da pronađem, nema svoj sajt na kome bi to pisalo.",
+})
+
 def load_config():
     p = HERE / "config.json"
     return json.loads((p if p.exists() else HERE / "config.example.json").read_text(encoding="utf-8"))

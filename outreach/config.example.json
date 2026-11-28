@@ -1,9 +1,8 @@
 {
-  "sender_name": "Vaše Ime",
-  "sender_phone": "06x/xxx-xxxx",
-  "sender_email": "you@gmail.com",
-  "price_setup": "XX.000 RSD",
-  "price_monthly": "X.XXX RSD",
+  "sender_name": "Slobodan Radanovic",
+  "sender_email": "boka.webdesigner@gmail.com",
+  "price_setup": "19.900 RSD",
+  "price_monthly": "1.500 RSD",
   "smtp_host": "smtp.gmail.com",
   "smtp_port": 587,
   "deadline": "nedelje, 29. novembra"
