@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detailing Money Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday money tool for an 18-year-old: direct, practical, no hype
+   IDEA a detailer's job sheet: glossy paint-red band, foam-white sheets, a price board
+   PICTURE the money climb to 15 April: target mass rising, your real earnings drawn over it
+   COLOUR candy red #c8102e field, graphite ink, foam white, aqua #19b3c2 for your real money
+   TYPE Archivo 800 display + Inter text
+   LAYOUT red band: title + 4 figures, chart full width beneath; then log form beside job list; then the playbook sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1113);--ink:light-dark(#121417,#eef0f2);--mute:light-dark(#5b6168,#a3a9b0);--red:light-dark(#c8102e,#a80d26);--redink:#fff;--aqua:light-dark(#0e8f9c,#3fd0dd);--panel:light-dark(#f3f4f5,#181b1e);--line:light-dark(#dcdfe2,#2a2e33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:12px}
+h3{font-size:19px;font-weight:800;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--red);color:var(--redink)}
+.hero p{color:#ffe3e7}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fg{background:rgba(0,0,0,.18);border-radius:10px;padding:10px 12px}
+.fg b{display:block;font:800 clamp(22px,3vw,30px)/1.1 Archivo,sans-serif;white-space:nowrap}
+.fg span{font-size:13px;color:#ffe3e7}
+.chart{background:var(--bg);color:var(--ink);border-radius:14px;margin-top:22px;padding:14px 14px 6px}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);padding:6px 4px}
+.key i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px}
+input,select{width:100%;font:16px Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.go{background:var(--red);color:#fff;border-color:var(--red);width:100%;margin-top:14px}
+button:hover{filter:brightness(1.08)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.x{background:none;border:0;color:var(--mute);min-height:32px;padding:0 6px}
+.note{font-size:13px;color:var(--mute)}
+.tag{font-size:12px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--mute)}
+.nav{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.nav a:hover{color:var(--red)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ph{border-top:6px solid var(--red);background:var(--panel);border-radius:0 0 12px 12px;padding:16px}
+.ph:nth-child(2){border-color:#7a0a1c}.ph:nth-child(3){border-color:var(--aqua)}
+.ph .amt{font:800 26px Archivo,sans-serif;white-space:nowrap}
+ul,ol{margin:0 0 12px;padding-left:20px}li{margin-bottom:6px}
+.scripts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}
+.sc blockquote{margin:0 0 12px;flex:1;white-space:pre-line}
+.alt{background:var(--panel)}
+.scroll{overflow-x:auto}
+@media(max-width:860px){.top,.grid2,.scripts{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.fig{min-height:260px}}
+@media(prefers-reduced-motion:no-preference){.actual{transition:d .4s}}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>Mobile car detailing: from €0 to about €11,000 by 15 April</h1>
+    <p style="margin-top:14px">You drive or walk to the customer's car and make it look new: inside, outside, or both. Under €250 to start, cash on the same day, and repeat customers every month. Log every job below and watch your line climb.</p>
+   </div>
+   <div class="figs" id="figs"></div>
+  </div>
+  <div class="chart">
+   <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Target money climb versus what you have earned"></svg></div>
+   <div class="key"><span><i style="background:color-mix(in srgb,var(--red) 22%,transparent)"></i>Target: what you should have earned by each date</span><span><i style="background:var(--aqua)"></i>You: real money earned (after supplies)</span></div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#log">Log a job</a><a href="#why">Why this</a><a href="#kit">Starter kit</a><a href="#prices">Prices</a><a href="#plan">The plan</a><a href="#clients">Getting clients</a><a href="#scale">Scaling</a><a href="#rules">Rules</a>
+</nav>
+
+<section class="band" id="log">
+ <div class="wrap grid2">
+  <form class="panel" id="f">
+   <h2>Log a job</h2>
+   <div class="row">
+    <div><label for="d">Date</label><input id="d" type="date" required></div>
+    <div><label for="s">Service</label><select id="s"></select></div>
+   </div>
+   <label for="c">Customer</label><input id="c" placeholder="e.g. Marko, black Audi A6" required>
+   <div class="row">
+    <div><label for="a">Paid (€)</label><input id="a" type="number" min="0" step="1" inputmode="decimal" required></div>
+    <div><label for="e">Supplies used (€)</label><input id="e" type="number" min="0" step="1" inputmode="decimal" value="8"></div>
+   </div>
+   <button class="go" type="submit">Add job</button>
+   <p class="note" style="margin-top:10px">Saved in this browser only. Picking a service fills in its price.</p>
+  </form>
+  <div>
+   <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px">
+    <h2 style="margin:0">Your jobs</h2>
+    <span><button id="undo" type="button" hidden>Undo delete</button> <button id="clr" type="button" hidden>Clear examples</button></span>
+   </div>
+   <div class="scroll"><table><thead><tr><th>Date</th><th>Customer</th><th class="n">Paid</th><th class="n">Profit</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+   <p class="note" id="ex" style="margin-top:8px"></p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="why">
+ <div class="wrap grid2">
+  <div>
+   <h2>Why detailing beats the other ideas</h2>
+   <p>I compared it with reselling, social-media management, tutoring and dropshipping. Detailing wins for you because:</p>
+  </div>
+  <ul>
+   <li><b>Cash on day one.</b> No website, ads or stock needed before the first euro. Your first job can be this weekend.</li>
+   <li><b>High hourly pay.</b> A €120 full detail takes 3–4 hours with about €10 of product: roughly €30+ an hour at 18.</li>
+   <li><b>Customers come back.</b> Sell monthly maintenance washes and a busy person becomes €40–60 every month without you finding them again.</li>
+   <li><b>It uses the post you sent.</b> Step 2 was "know high-end cars". Owners of expensive cars pay the most and care most about how the car looks. Every job is a conversation with exactly the people that post is about.</li>
+   <li><b>It scales.</b> Once you have more bookings than hours, a friend does jobs and you keep a cut.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="kit">
+ <div class="wrap grid2">
+  <div>
+   <h2>Starter kit: about €200–250</h2>
+   <p>Buy only this. Upgrade from profits, not before. If you can't cover it, borrow from your parents against your first 3 jobs, or do 2 interior-only jobs first, which need just the vacuum and towels.</p>
+   <p class="note">Prices are typical EU online prices; yours may differ.</p>
+  </div>
+  <div class="scroll"><table><thead><tr><th>Item</th><th>What for</th><th class="n">About</th></tr></thead><tbody id="kitb"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band alt" id="prices">
+ <div class="wrap grid2">
+  <div>
+   <h2>Price menu</h2>
+   <p>Start at these prices. Raise them €10–20 once you're booked a week ahead. Never haggle; offer a smaller package instead.</p>
+   <p>Add-ons: pet hair €15, seat shampoo €25, headlight restore €30, engine bay €20.</p>
+  </div>
+  <div class="scroll"><table><thead><tr><th>Package</th><th>What's included</th><th>Time</th><th class="n">Price</th></tr></thead><tbody id="pb"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="plan">
+ <div class="wrap">
+  <h2>The plan, week by week</h2>
+  <p>The targets in the chart above come from these three phases. They're realistic if you put in about 15–20 hours a week, more at weekends. They're goals, not promises.</p>
+  <div class="phases">
+   <div class="ph"><h3>1. Start (7 Dec – 4 Jan)</h3><div class="amt">≈ €350 / week</div>
+    <ul><li>This week: buy the kit and detail your family's and 2 friends' cars free or for supply cost. Take before and after photos of every one.</li><li>Make an Instagram and a WhatsApp Business profile with those photos.</li><li>Sell "Christmas clean" gift vouchers (€60 interior) for people to give as presents.</li><li>Goal: 5 paying jobs a week.</li></ul></div>
+   <div class="ph"><h3>2. Winter grind (5 Jan – 1 Mar)</h3><div class="amt">≈ €500 / week</div>
+    <ul><li>Push interiors and "winter salt" washes: work in a customer's garage or underground parking (ask the building first).</li><li>Sign up 10 monthly maintenance customers at €45–55.</li><li>Approach 2–3 used-car dealers: they need cars prepped for sale every week.</li><li>Goal: 6–8 jobs a week.</li></ul></div>
+   <div class="ph"><h3>3. Spring rush (2 Mar – 15 Apr)</h3><div class="amt">≈ €900 / week</div>
+    <ul><li>Spring is the busiest season: everyone wants the winter dirt gone.</li><li>Bring in one friend; they do jobs, you take 30–40%.</li><li>Upsell the Showroom package and hand-wax sealant.</li><li>Goal: 10–14 jobs a week between the two of you.</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="clients">
+ <div class="wrap">
+  <h2>Getting clients: copy these</h2>
+  <p>Do outreach every day before you think you're ready. 20 messages or conversations a day gets you about 1–2 bookings.</p>
+  <div class="scripts" id="scr"></div>
+  <h3 style="margin-top:22px">Where to look</h3>
+  <ul>
+   <li><b>Your street and your parents' contacts.</b> Ask your parents to post your photos in their WhatsApp groups. Fastest first customers.</li>
+   <li><b>Local Facebook groups, Instagram, TikTok.</b> Post a 15-second before-and-after video of every job. Detailing videos get shared a lot.</li>
+   <li><b>Offices and gyms.</b> Cars sit in the car park all day. Offer to detail them there, with the manager's permission.</li>
+   <li><b>Car dealers, rental firms, driving schools.</b> Steady weekly work. Offer a lower price for 5+ cars.</li>
+   <li><b>Expensive cars.</b> Leave a clean, polite card under the wiper of nice cars in residential streets. Never touch the car itself.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="scale">
+ <div class="wrap grid2">
+  <div><h2>How you get past the target</h2><p>One person tops out at around 12–15 jobs a week. To go further:</p></div>
+  <ol>
+   <li><b>Recurring first.</b> 20 monthly customers at €50 is €1,000 a month before you look for anyone new.</li>
+   <li><b>Hire friends per job.</b> Pay them 60–70% of the job price; you find the customers, set the standard and keep the rest.</li>
+   <li><b>Raise prices</b> every time you're booked more than 7 days ahead.</li>
+   <li><b>Business accounts</b> (dealers, rentals, companies with car fleets): one deal can mean 10+ cars a month.</li>
+   <li><b>Ask every happy customer</b> for one name. Give €10 off their next wash for a referral that books.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="band alt" id="rules">
+ <div class="wrap grid2">
+  <div><h2>Rules that keep you out of trouble</h2><p>Boring, but they protect your money.</p></div>
+  <ul>
+   <li><b>Register once it's real.</b> Most EU countries require you to register as a sole trader or freelancer and declare income. Ask your local tax office or an accountant what applies to you at 18. Many have simple low-income schemes.</li>
+   <li><b>Water and runoff.</b> Some cities ban washing soapy cars on the street. Use rinseless or waterless wash products for exteriors and you avoid the issue.</li>
+   <li><b>Take photos of every car before you start</b>, including existing scratches, so nobody can blame you for old damage.</li>
+   <li><b>Never use a polishing machine on paint until you've practised</b> on a scrap panel from a scrapyard. You can burn through clear coat.</li>
+   <li><b>Save 25% of everything</b> for tax, new supplies and repairs. Spend the rest how you like.</li>
+  </ul>
+ </div>
+</section>
+
+<script>
+{
+const K='detail-jobs-v1';
+const PRICES=[['Express exterior','Rinseless wash, wheels, tyre shine, windows','45 min',40],['Interior refresh','Vacuum, wipe down all plastics, windows, mats','1.5 h',60],['Full detail','Interior refresh + exterior wash + spray wax','3–4 h',120],['Showroom','Full detail + clay bar + seat shampoo + hand sealant','6 h',220],['Monthly maintenance','Light inside and out, every 4 weeks','1 h',50],['Dealer prep (per car, 5+)','Interior + exterior so the car is ready to sell','2 h',70]];
+const KIT=[['Wet/dry vacuum (or borrow one)','Interiors, the main money maker',60],['Rinseless wash concentrate','Exterior wash with no hose, 1 L = 30+ cars',20],['All-purpose cleaner + interior detailer','Plastics, dash, door panels',20],['Microfibre towels, 20+','Everything; never reuse a dirty one on paint',20],['Detailing brushes + wheel brush','Vents, seams, wheels',20],['Glass cleaner','Streak-free windows',8],['Spray wax / sealant','Shine and protection for upsells',15],['Tyre shine','The finishing touch customers notice',10],['2 buckets with grit guards','Safe washing',15],['Extension cable + headlamp','Garages and dark winter evenings',25]];
+const SCRIPTS=[['WhatsApp / Instagram post','I just started a mobile car detailing service. I come to you, at home or at work, and your car is spotless in a few hours.\n\nInterior refresh €60 · Full detail €120\nThis week only: €10 off your first booking.\n\nMessage me to book.'],['Message to someone you know','Hey! I started detailing cars and I\'m building up my photos. Can I do your car this week at a discount? Interior is normally €60; for you €40. I come to you, takes about 90 minutes.'],['Card under a windscreen wiper','Your car is beautiful. I\'m a local mobile detailer: I come to your home or office and make it look like the day you bought it.\nInterior from €60 · Full detail from €120\nWhatsApp: (your number)'],['Pitch to a car dealer','Hi, I run a mobile detailing service nearby. I prep cars for sale on site: interior, exterior, engine bay. For 5+ cars a month it\'s €70 a car. Can I do one car free so you can see the quality?'],['After the job (the post\'s step 4)','Thanks for having me today. Here are your before and after photos. If you\'re happy, I do a €50 monthly clean to keep it this way. And if you know anyone who\'d like their car done, I\'ll give you €10 off your next one.'],['Follow-up next day','Hi, hope you\'re enjoying the car! You mentioned (something from your chat). Just checking everything is OK. Here whenever you need me.']];
+const EX=[['2026-12-06','Dad, VW Golf (example)','Interior refresh',40,8],['2026-12-06','Neighbour, Škoda Octavia (example)','Full detail',120,12],['2026-12-07','Mum\'s friend, BMW X3 (example)','Interior refresh',60,8]];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>'€'+Math.round(n).toLocaleString('en-IE');
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const START=new Date(2026,11,7),END=new Date(2027,3,15);
+const PH=[[new Date(2026,11,7),350],[new Date(2027,0,5),500],[new Date(2027,2,2),900]];
+const DAY=864e5;
+const target=d=>{let t=0;for(let i=0;i<PH.length;i++){const a=PH[i][0],b=i+1<PH.length?PH[i+1][0]:END;if(d<=a)break;const e=d<b?d:b;t+=(e-a)/DAY*PH[i][1]/7}return t};
+const GOAL=target(END);
+let jobs=[],last=null;
+try{const r=localStorage.getItem(K);jobs=r?JSON.parse(r):EX.map((j,i)=>({id:'ex'+i,d:j[0],c:j[1],s:j[2],a:j[3],e:j[4],ex:true}))}catch(_){jobs=EX.map((j,i)=>({id:'ex'+i,d:j[0],c:j[1],s:j[2],a:j[3],e:j[4],ex:true}))}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(jobs))}catch(_){}};
+const $=id=>document.getElementById(id);
+$('pb').innerHTML=PRICES.map(p=>`<tr><td><b>${p[0]}</b></td><td>${p[1]}</td><td style="white-space:nowrap">${p[2]}</td><td class="n"><b>€${p[3]}</b></td></tr>`).join('');
+$('kitb').innerHTML=KIT.map(k=>`<tr><td><b>${k[0]}</b></td><td>${k[1]}</td><td class="n">€${k[2]}</td></tr>`).join('')+`<tr><td colspan="2"><b>Total</b></td><td class="n"><b>€${KIT.reduce((s,k)=>s+k[2],0)}</b></td></tr>`;
+$('s').innerHTML=PRICES.map((p,i)=>`<option value="${i}">${p[0]} (€${p[3]})</option>`).join('')+'<option value="x">Other</option>';
+$('s').onchange=()=>{const p=PRICES[$('s').value];if(p)$('a').value=p[3]};
+$('scr').innerHTML=SCRIPTS.map((s,i)=>`<div class="sc"><h3>${s[0]}</h3><blockquote id="q${i}">${esc(s[1])}</blockquote><button type="button" data-q="${i}">Copy</button></div>`).join('');
+$('scr').onclick=e=>{const b=e.target.closest('button[data-q]');if(!b)return;navigator.clipboard.writeText(SCRIPTS[b.dataset.q][1]).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)}).catch(()=>{b.textContent='Select the text to copy'})};
+const today=new Date();today.setHours(0,0,0,0);
+$('d').value=ymd(today);$('a').value=PRICES[0][3];
+function render(){
+ jobs.sort((x,y)=>y.d.localeCompare(x.d));
+ const prof=jobs.reduce((s,j)=>s+(+j.a||0)-(+j.e||0),0);
+ const tNow=target(today<START?START:today>END?END:today);
+ const left=Math.max(0,Math.ceil((END-today)/DAY));
+ const diff=prof-tNow;
+ $('figs').innerHTML=[[eur(prof),'earned so far'],[eur(GOAL),'target by 15 Apr'],[(diff>=0?'+':'−')+eur(Math.abs(diff)),diff>=0?'ahead of plan':'behind plan'],[left+' days','left']].map(f=>`<div class="fg"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+ $('tb').innerHTML=jobs.length?jobs.map(j=>`<tr><td style="white-space:nowrap">${esc(pd(j.d).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}</td><td>${esc(j.c)}${j.ex?' <span class="tag">example</span>':''}<div class="note">${esc(j.s)}</div></td><td class="n">${esc(eur(+j.a||0))}</td><td class="n">${esc(eur((+j.a||0)-(+j.e||0)))}</td><td><button class="x" type="button" data-del="${esc(j.id)}" aria-label="Delete">✕</button></td></tr>`).join(''):'<tr><td colspan="5" class="note">No jobs yet. Your first one goes here.</td></tr>';
+ const hasEx=jobs.some(j=>j.ex);
+ $('clr').hidden=!hasEx;$('ex').textContent=hasEx?'The rows marked example show how it works. Clear them when you log your first real job.':'';
+ $('undo').hidden=!last;
+ draw();
+}
+const s=$('svg'),fig=$('fig');
+function draw(){
+ const W=fig.clientWidth,H=fig.clientHeight;if(!W)return;
+ const m={l:W<520?44:58,r:W<520?12:70,t:16,b:30},iw=W-m.l-m.r,ih=H-m.t-m.b;
+ const span=END-START,x=d=>m.l+(d-START)/span*iw;
+ const prof=jobs.reduce((s,j)=>s+(+j.a||0)-(+j.e||0),0);
+ const top=Math.ceil(Math.max(GOAL,prof)/2000)*2000,y=v=>m.t+ih-v/top*ih;
+ let area=`M${x(START)},${y(0)}`,ln='';
+ for(let t=+START;t<=+END;t+=DAY*3){const d=new Date(t);area+=`L${x(d).toFixed(1)},${y(target(d)).toFixed(1)}`;ln+=(ln?'L':'M')+x(d).toFixed(1)+','+y(target(d)).toFixed(1)}
+ area+=`L${x(END)},${y(GOAL)}L${x(END)},${y(0)}Z`;ln+=`L${x(END)},${y(GOAL)}`;
+ let g='';
+ for(let v=0;v<=top;v+=W<520?4000:2000)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v?(v/1000)+'k':'€0'}</text>`;
+ const mons=[[2026,11],[2027,0],[2027,1],[2027,2],[2027,3]];
+ mons.forEach(([yy,mm])=>{const d=new Date(yy,mm,1);const dd=d<START?START:d;g+=`<text x="${x(dd)}" y="${H-8}" text-anchor="${d<START?'start':'middle'}">${d.toLocaleDateString('en-GB',{month:'short'})}</text>`});
+ const pts=jobs.filter(j=>pd(j.d)>=START&&pd(j.d)<=END).slice().sort((a,b)=>a.d.localeCompare(b.d));
+ let cum=0,act=`M${x(START)},${y(0)}`;
+ for(const j of pts){const d=pd(j.d);act+=`L${x(d).toFixed(1)},${y(cum).toFixed(1)}`;cum+=(+j.a||0)-(+j.e||0);act+=`L${x(d).toFixed(1)},${y(cum).toFixed(1)}`}
+ const lastD=pts.length?pd(pts[pts.length-1].d):START;let tn=today>lastD?today:lastD;tn=tn<START?START:tn>END?END:tn;act+=`L${x(tn).toFixed(1)},${y(cum).toFixed(1)}`;
+ const lx=x(END),ly=y(GOAL);
+ s.innerHTML=g+`<path d="${area}" fill="color-mix(in srgb,var(--red) 22%,transparent)"/><path d="${ln}" fill="none" stroke="var(--red)" stroke-width="2"/>`+
+  `<line x1="${x(tn)}" x2="${x(tn)}" y1="${m.t}" y2="${m.t+ih}" stroke="var(--mute)" stroke-dasharray="3 4"/><text x="${x(tn)+6}" y="${m.t+12}">today</text>`+
+  `<path class="actual" d="${act}" fill="none" stroke="var(--aqua)" stroke-width="3.5" stroke-linejoin="round"/><circle cx="${x(tn)}" cy="${y(cum)}" r="5" fill="var(--aqua)"/>`+
+  (W>=520?`<text x="${lx+6}" y="${ly+4}" style="fill:var(--ink);font-weight:600">${eur(GOAL)}</text>`:`<text x="${lx-4}" y="${ly-8}" text-anchor="end" style="fill:var(--ink);font-weight:600">${eur(GOAL)}</text>`);
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+$('f').onsubmit=e=>{e.preventDefault();const a=parseFloat($('a').value),ex=parseFloat($('e').value)||0;const c=$('c').value.trim();if(!c||!(a>=0))return;
+ const si=$('s').value;jobs.push({id:'j'+Date.now(),d:$('d').value||ymd(today),c,s:PRICES[si]?PRICES[si][0]:'Other',a,e:ex});save();$('c').value='';render()};
+$('tb').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;const i=jobs.findIndex(j=>j.id===b.dataset.del);if(i<0)return;last=jobs[i];jobs.splice(i,1);save();render()};
+$('undo').onclick=()=>{if(last){jobs.push(last);last=null;save();render()}};
+$('clr').onclick=()=>{jobs=jobs.filter(j=>!j.ex);last=null;save();render()};
+render();
+}
+</script>
+</body>
+</html>
