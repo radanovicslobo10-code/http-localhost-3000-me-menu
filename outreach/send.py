@@ -68,7 +68,7 @@ def main():
     if not send:
         print("Dry run: nothing sent. Review the drafts, then run with --send.")
         return
-    if "--send" in sys.argv and "--ignore-deadline" not in sys.argv and datetime.date.today() > datetime.date(2026, 11, 28):
+    if "--send" in sys.argv and "--ignore-deadline" not in sys.argv and datetime.date.today() > datetime.date(2026, 12, 7):
         print("WARNING: the email says the offer is valid until", cfg["deadline"], "- update 'deadline' in config.json if that has passed or is too close.")
     if "Vaše Ime" in cfg["sender_name"] or "XX" in cfg["price_setup"]:
         sys.exit("Fill in config.json (name, phone and prices) before sending.")
